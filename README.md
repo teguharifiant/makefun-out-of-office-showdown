@@ -8,14 +8,14 @@ Entry for the [Out-of-Office One-Liner Showdown](https://make.fun/bounty/u-bigdi
 
 ## The line
 
-> Out of office until Monday — my inbox is on holiday too, but it promised to behave until I'm back.
+> Out of office until Monday — my inbox went on holiday too, so expect a slow, sunburnt reply when I'm back.
 
 One short auto-reply a real person would actually set: warm, a little dry,
 and readable at a glance on a phone screen.
 
 ## How it works
 
-`main.ts` writes that single line to `/output/entry.txt` (98 characters,
+`main.ts` writes that single line to `/output/entry.txt` (106 characters,
 inside the 1–120 character gate). No network, no dependencies, no secrets.
 
 Run it with:
